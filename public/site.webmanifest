@@ -1,0 +1,14 @@
+{
+  "name": "Mopul Zâmbitor",
+  "short_name": "Mopul Zâmbitor",
+  "description": "Curățenie profesională pentru scările blocurilor din Constanța.",
+  "lang": "ro",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1c4b6e",
+  "icons": [
+    { "src": "/mz-icon.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/mz-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
